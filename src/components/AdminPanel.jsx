@@ -272,14 +272,14 @@ const AdminPanel = () => {
                 <div className="text-center">
                   <p className="text-xs text-gray-500">Today's Bookings</p>
                   <p className="text-lg font-bold text-orange-600">
-                    {stats.totalBookings}
+                    {stats?.totalBookings || 0}
                   </p>
                 </div>
                 <div className="w-px h-8 bg-gray-300"></div>
                 <div className="text-center">
                   <p className="text-xs text-gray-500">Revenue</p>
                   <p className="text-lg font-bold text-green-600">
-                    ₹{stats.revenue / 100}
+                    ₹{(stats?.revenue || 0) / 100}
                   </p>
                 </div>
               </div>
